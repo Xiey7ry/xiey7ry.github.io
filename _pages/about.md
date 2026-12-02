@@ -17,17 +17,15 @@ Expected graduation: June 2027
 
 ## 中文简介
 
-我目前就读于福建农林大学乡村振兴学院农村发展专业，主要关注农村社会学、家庭研究与人口流动。我的研究兴趣集中于跨地域生计背景下的家庭组织与社会再生产，尤其关注家庭成员空间分离之后，代际照料、家庭责任与城乡联系如何发生变化。
+我目前就读于福建农林大学乡村振兴学院农村发展专业。我的研究兴趣主要涉及农村社会学、家庭研究与人口流动，尤其关注跨地域生计背景下的家庭组织、代际关系与社会再生产，以及家庭成员空间分离后照料责任和家庭支持网络的变化。
 
-我来自福建三明，正在以沙县及其周边地区为重要田野，尝试从家庭生命历程和跨地方联系出发，理解劳动力外出与家庭照料安排之间的动态关系。研究方法上，我主要采用深度访谈、家庭史访谈与问卷调查，并结合定量分析开展研究。
+在研究方法上，我注重将实地调查与数据分析相结合，具备问卷调查、深度访谈、家庭史访谈和社会网络分析经验，并能够运用 Stata、SPSS、Python 等工具开展定量分析与数据可视化。
 
 ## English
 
-I am a master's student in Rural Development at the College of Rural Revitalization, Fujian Agriculture and Forestry University, China. My research interests lie in rural sociology, family studies, population mobility, and social reproduction.
+I am a master's student in Rural Development at the College of Rural Revitalization, Fujian Agriculture and Forestry University, China. My research interests include rural sociology, family studies, and population mobility, with a particular focus on family organization, intergenerational relations, and social reproduction in the context of translocal livelihoods.
 
-My current research examines how translocal livelihoods reshape family organization and intergenerational care. Drawing on fieldwork in Shaxian and surrounding areas in Fujian, I am particularly interested in how families negotiate care, responsibility, and intergenerational relationships when their members live and work across different places.
-
-My methodological interests include ethnographic fieldwork, in-depth and family-history interviews, questionnaire surveys, and quantitative analysis.
+Methodologically, I seek to combine field-based inquiry with empirical data analysis. My experience and interests include questionnaire surveys, in-depth interviews, family-history interviews, social network analysis, and quantitative analysis using Stata, SPSS, and Python.
 
 ## Research interests / 研究兴趣
 
@@ -41,6 +39,12 @@ My methodological interests include ethnographic fieldwork, in-depth and family-
 
 - **M.A. in Rural Development**, Fujian Agriculture and Forestry University, 2024–2027 (expected)
 - **B.A. in Rural Regional Development**, Yan Jialong Experimental Class, Fujian Agriculture and Forestry University, 2020–2024
+
+## Honors and awards / 荣誉奖励
+
+- National Scholarship, 2026 / 2026年国家奖学金
+- First-Class Academic Scholarship, Fujian Agriculture and Forestry University, 2025 and 2026 / 福建农林大学2025、2026年学业一等奖学金
+- Third Prize, 2026 Fujian Agriculture and Forestry University Mathematical Modeling Competition / 2026年福建农林大学数学建模竞赛三等奖
 
 ## Methods and skills / 研究方法与技能
 
