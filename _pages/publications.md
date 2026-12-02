@@ -15,11 +15,11 @@ My publications cover rural development, family and social relations, and agricu
 1. Wang, S., Xie, Y., & Wang, X. (2026). Peer relational alienation and self-reported scholarly progress among postgraduate students in China: an exploratory sequential mixed-methods study. *Frontiers in Psychology*, 17, 1936975. [https://doi.org/10.3389/fpsyg.2026.1936975](https://doi.org/10.3389/fpsyg.2026.1936975)  
    **Author position:** Second author.
 
-2. 王舒泓，胡永圣，**谢永淇**. (2026). 文化生态视域下畲族文化传承实践探析——以福建省宁德市为例. *台湾农业探索*.  
-   **作者顺序：** 第三作者。期刊记录显示发表于 2026 年 4 月 7 日；截图未显示卷期、页码及 DOI。
-
-3. Xie, Y., Wang, S., Hao, Z., Liu, F., & Wang, S. (2026). Unbinding from the soil: female off-farm entrepreneurship and the reconfiguration of household land in rural China. *Frontiers in Sustainable Food Systems*, 10, 1887306. [https://doi.org/10.3389/fsufs.2026.1887306](https://doi.org/10.3389/fsufs.2026.1887306)  
+2. Xie, Y., Wang, S., Hao, Z., Liu, F., & Wang, S. (2026). Unbinding from the soil: female off-farm entrepreneurship and the reconfiguration of household land in rural China. *Frontiers in Sustainable Food Systems*, 10, 1887306. [https://doi.org/10.3389/fsufs.2026.1887306](https://doi.org/10.3389/fsufs.2026.1887306)  
    **Author position:** First author.
+
+3. 王舒泓，胡永圣，**谢永淇**. (2026). 文化生态视域下畲族文化传承实践探析——以福建省宁德市为例. *台湾农业探索*.  
+   **作者顺序：** 第三作者。期刊记录显示发表于 2026 年 4 月 7 日；截图未显示卷期、页码及 DOI。
 
 ## 2025
 
